@@ -1,0 +1,6 @@
+.env
+downloads/
+clips/
+frames/
+__pycache__/
+*.pyc
