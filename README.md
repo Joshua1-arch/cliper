@@ -1,3 +1,12 @@
+---
+title: Clip Factory
+emoji: 🎥
+colorFrom: blue
+colorTo: indigo
+sdk: streamlit
+app_file: app.py
+pinned: false
+---
 # AI Viral Clip Factory
 
 Lightweight Streamlit app that downloads a source video, samples frames with FFmpeg, asks the configured OpenAI-compatible API for viral moments, cuts the selected moment, previews it, and posts to connected platforms.
