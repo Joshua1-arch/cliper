@@ -1,6 +1,8 @@
-.env
+__pycache__/
 downloads/
 clips/
 frames/
-__pycache__/
+scratch/
+bin/
+.env
 *.pyc
